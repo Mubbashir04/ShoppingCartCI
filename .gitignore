@@ -1,0 +1,17 @@
+# Maven generated files
+target/
+
+# Eclipse generated files
+.project
+.classpath
+.settings/
+
+# Java compiled files
+*.class
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
